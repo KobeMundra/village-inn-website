@@ -1,0 +1,11 @@
+{
+  "name": "village-inn-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample website concept for The Village Inn in East Kilbride.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "start:lan": "HOST=0.0.0.0 node server.js"
+  }
+}
